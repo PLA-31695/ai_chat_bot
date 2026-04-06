@@ -40,7 +40,7 @@ export default function login() {
                             className="font-semibold text-gray-800 hover:underline dark:text-zinc-200"
                             href="/register"
                         >
-                            Sign up
+                            Sign Up
                         </Link>
                         {" for free."}
                     </p>
