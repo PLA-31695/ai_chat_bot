@@ -46,12 +46,12 @@ export default function login() {
                     </p>
 
                 </AuthForm>
-                    {/* <button
+                    <button
                     onClick={() => signIn("google")}
                     className="w-full py-2 border rounded-md hover:bg-gray-100"
                 >
                     Continue with Google
-                </button> */}
+                </button>
             </div>
         </div>
 
